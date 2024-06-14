@@ -1,3 +1,5 @@
+
+![EU first page image](https://github.com/shubhangixrawat/EU-GDP-FDI-and-Trade-Openness-/assets/111901677/f1f7f4dd-fdef-40ba-93a1-37b10c298f6c)
 ## The European Union's Economic Evolution: A Comprehensive Study of Trade Openness, GDP, and FDI
 
 The European Union (EU) also represents the epitome of the whole economic integration,
